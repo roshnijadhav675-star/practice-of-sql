@@ -17,4 +17,5 @@ My daily SQL practice using MySQL Workbench.
 ## Files
 | File | Topic |
 | --- | --- |
-| 01_sql_basics.sql | Databases, tables, constraints, INSERT, SELECT, aggregates,group by, having,update,delete,join,subquery,window functions |
+| 01_sql_basics.sql | Databases, tables, constraints, INSERT, SELECT, aggregates,group by, having,update,delete,join,subquery,window functions,|
+theroy did ...
