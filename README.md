@@ -1,4 +1,4 @@
-# Practice of SQL
+# Practice of SQL 
 
 My daily SQL practice using MySQL Workbench.
 
