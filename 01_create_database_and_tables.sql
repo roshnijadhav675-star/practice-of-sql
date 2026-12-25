@@ -4,7 +4,6 @@ create database project1;
 drop database project1;
 create database hostel;
 
-
 #for going on that database
 use project;
 
