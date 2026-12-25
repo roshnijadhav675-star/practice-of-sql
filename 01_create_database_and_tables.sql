@@ -7,7 +7,6 @@ create database hostel;
 #for going on that database
 use project;
 
-
 #creating a table
 create table company(
 PROJECT_ID INT primary key,
