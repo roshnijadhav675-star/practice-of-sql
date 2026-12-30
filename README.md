@@ -11,7 +11,7 @@ My daily SQL practice using MySQL Workbench.
 - [x] SELECT, WHERE, LIMIT, ORDER BY
 - [x] Aggregate functions (MAX, MIN, COUNT, SUM, AVG)
 - [+] GROUP BY, HAVING
-- [+] UPDATE, DELETE
+- [+] UPDATE, DELETE`
 - [+] JOINs, subqueries, window functions
 
 ## Files
